@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>$(NetCoreVersion)</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Description>Core library for detecting LLM-generated "sloppy" code patterns in .NET projects. Use this library to build custom detection rules, IDE extensions, or integrate slopwatch into your own analysis pipelines.</Description>
+
+    <!-- NuGet package configuration -->
+    <IsPackable>true</IsPackable>
+    <PackageId>Slopwatch</PackageId>
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Expose internals to test project -->
+    <InternalsVisibleTo Include="Slopwatch.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Akka.Streams" />
+    <PackageReference Include="Microsoft.AspNetCore.Razor.Language" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+    <PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" />
+  </ItemGroup>
+
+</Project>
